@@ -37,3 +37,37 @@ Het plan dat ik nu heb is dat ik een manier wil zoeken voor Roger om grafieken/p
 Een idee zou bijvoorbeeld zijn om met geluid te werken, een trend in een lijngrafiek kun je visueel bekijken, maar misschien dat het een idee kan zijn om dit te tonen door een verandering in geluid/toonhoogte. Een hoger wordende toon is een uptrend en vise versa.  
 
 
+Notules tijdens testen - gemaakt door Jochem
+_Even wat uitkomsten. Puur wat aantekeningen. Kan later wel wat beter uitgewerkt worden._
+
+_Het testen was erg moeilijk. Knoppen moeten dus groot zijn._
+
+_Schermdelen zelf was al een drama, omdat alles super klein is._
+
+_Het moet echt een dark mode zijn. Hij kan dus wel zijn muis gebruiken, maar met moeite. Het hoeft niet heel toegankelijk te zijn voor toetsenborden, want hij kan dus gewoon zijn muis gebruiken. Wel moeten de knoppen groot zijn en donker._
+
+_Een uitklapbaar menu (met spatie etc.) hoeft dus niet. Want hij kan gewoon hoveren. Met tab is hij ook wel bekend, dus zo kun je ook iets meer toegankelijk maken. Maar het is niet zo dat hij alleen maar tab gebruikt. Virtuele cursor. _
+_→ Liever met screen reader alleen en zonder muis (gaf Roger aan)_
+
+_Dark mode werkt heel goed. Probeer de teksten groot te doen. Wellicht een idee om niet te veel getallen bij elkaar neer te zetten. _
+
+_Beetje afkijken bij vorig jaar. Even in de repo kijken wie er bij Roger zaten en dan even in hun repo kijken. Werkt ook wel lekker. _
+
+_Inhoud van tabel wordt niet gelezen. Hij springt van de ene naar de andere. Met z’n muis kan hij er wel naartoe. Wellicht een idee om rekening te houden met die virtuele cursor. Hij werkt schijnbaar heel erg met een combinatie van verschillende dingen (screenreader, virtuele cursor & zicht)._
+
+_Snelle aanname (volgende keer testen): Grote tabel met veel contrast en borders. Volgende keer hier erg rekening mee houden. Door het testen hebben we nu wel een beeld van wat hij kan en wat niet._
+
+_Bij table 2 wordt de hele table overgeslagen. Moet wel muis gebruiken, maar wil eigenlijk niet._
+
+_Er gaat iets niet goed met de tab functie bij het eerste menu. Er klapt niets open en hij gaat de items ook niet langs. Zou ook kunnen liggen aan het feit dat Roger nu alleen Chrome deelt en niet zijn hele scherm._
+
+_Het andere menu werkt ook, wij zien alleen niet waar de focus bij Roger op staat, waardoor het lastig te zien en dus te testen is. Enter opent het menu item wel, maar esc sluit het niet af. Het kan komen door het programma (Supernova) en de virtuele muis die daarbij hoort._
+
+_Maken/bewerken/interactie => computer_
+_Passief/bekijken/lezen => telefoon_
+
+_Supernova_
+
+_ravellir@xs4all.nl_
+
+
