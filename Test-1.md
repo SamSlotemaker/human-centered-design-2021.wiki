@@ -34,7 +34,7 @@ Roger probeert het meeste te halen uit zij restvisus.
 
 ### Eerste idee
 Het plan dat ik nu heb is dat ik een manier wil zoeken voor Roger om grafieken/plattegronden te begrijpen. 
-Een idee zou bijvoorbeeld zijn om met geluid te werken, een trend in een lijngrafiek kun je visueel bekijken, maar misschien dat het een idee kan zijn om dit te tonen door een verandering in geluid/toonhoogte. Een hoger wordende toon is een uptrend en vise versa.  
+Een idee zou bijvoorbeeld zijn om met geluid te werken, een trend in een lijngrafiek kun je visueel bekijken, maar misschien dat het een idee kan zijn om dit te tonen door een verandering in geluid/toonhoogte. Een hoger wordende toon is een uptrend en vise versa. Ook is het belangrijk om mee te nemen dat Roger nog wel voor een deel zicht heeft en hier ook nog vaak gebruik van probeert te maken doordat hij terugvalt in oude gewoontes, hierdoor wil ik gebruik maken van een hoog contrast en (overdreve) grote knoppen en tekst, zodat Roger naast een screenreader nog zoveel mogelijk nut haalt uit het visuele. Ik wil volgende week gaan testen of hij hiermee tabellen en grafieken nog kan begrijpen zonder dat deze worden voorgelezen. 
 
 
 ## Notules tijdens testen - gemaakt door Jochem
