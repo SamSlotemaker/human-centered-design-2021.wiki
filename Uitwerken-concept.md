@@ -27,3 +27,17 @@ Na het zien van het eerste ontwerp viel het me op dat ik alles in het midden heb
 ### Geluid
 Ook heb ik geluid toegevoegd, de pagina zal regengeluid afspelen wanneer het gaat regenen en toont een geluid van tjirpende vogels wanneer het mooi weer is, ook weer om Roger zo snel mogelijk de nodige informatie te geven, zonder dat hij de pagina uberhaupt zou hoeven bekijken. 
 
+## Na tweede test
+
+Na de tweede test wil aan de hand van de feedback in iedergeval de volgende dingen oplossen: 
+
+1. Ik wil dat Roger zijn ogen nog minder hoeft te gebruiken.
+2. Ik wil dat roger de muis nog minder hoeft te gebruiken.
+3. Ik wil dat geluid een groter onderdeel wordt van het concept
+4. Ik wil dat het ontwerp iets persoonlijker wordt. 
+
+Ideeën hiervoor zouden kunnen zijn:
+1. De kleur overheersend maken in plaats van tekst
+2. Maak gebruik van smart default om het keuzescherm te elimineren. 
+3. Maak het ontwerp volledig mogelijk zonder te hoeven kijken en lezen
+4. 
