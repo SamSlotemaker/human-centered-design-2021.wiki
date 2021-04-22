@@ -11,3 +11,10 @@ Inzichten uit andere tests:
 * Spraak kan goed werken, maar is lastig om in 1 keer goed te doen zonder zeer duidelijke instructie. 
 * Screenreader blokkeert toetscombinaties
 
+Tijdens de test
+De test met Roger ging eigenlijk erg goed. Het scrollen met het muiswiel werkte goed en het uitspreken werkte erg duidelijk. Ook vond roger het fijn dat er een 'smart default' gebruikt werd en werkte het ontwerp zonder dat supernova met de besturing ging knoeien. 
+
+### Te positief (?)
+De test was wellicht iets te positief, alles ging goed waardoor er niet perse aanknopingspunten zijn om het ontwerp op te verbeteren. Wel gaf Roger aan dat de kleur rood niet erg goed te onderscheiden was, daardoor is het misschien een idee om deze iets duidelijk te maken.
+
+Omdat de test zo goed ging, is het voor mij wel erg fijn om te weten dat dit ontwerp goed werkt, vooral omdat dit de laatste test is met roger. Ik zou me dus nu wellicht kunnen focussen om de site wat persoonlijker te maken, of om hem misschien uit te breiden naar mobiel. Beide zullen voor mij de grootste uitdagingen worden. 
