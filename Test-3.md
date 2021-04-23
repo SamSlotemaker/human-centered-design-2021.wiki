@@ -1,4 +1,5 @@
 Voor de derde test heb ik mijn prototype weer aangepast naar aanleiding van de feedback. 
+![Schermopname (158)](https://user-images.githubusercontent.com/60625329/115834754-daf9bb00-a415-11eb-8420-0c3278b01a22.png)
 
 Voorbereiding
 Tijdens de test wil ik er vooral achterkomen of het fijn voor roger is dat alles nu met geluid gebeurt en het in principe zonder zijn ogen kan gebeuren. Ik wil weten of het geluid een juiste toevoeging is en of het navigeren met het muiswiel werkt. 
