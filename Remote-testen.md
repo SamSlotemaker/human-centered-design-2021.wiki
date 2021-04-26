@@ -14,5 +14,9 @@ Zorg ervoor dat je vooraf goed hebt afgesproken waar je online digitaal ontmoet,
 Bij digitale interviews kan het gesprek opgenomen worden (check of alle partijen hier content mee zijn). Zorg er voor dat je een opname methode kiest waarbij zowel beeld als geluid worden vastgelegd en test dit vooraf.
 
 
+
+## Achteraf
+Na het testen zijn wij er achter gekomen dat Remote testen zeker niet de beste oplossing is. Het grootste probleem waar wij tegenaan liepen was het feit dat computergeluiden gefilterd werden, waardoor wij niet de volledige ervaring meekregen van de testpersoon. Een idee voor een volgende keer zou zijn om deze geluiden apart op te nemen in de ruimte van de testpersoon (mocht dit mogelijk zijn) of om een room te kiezen waar computergeluiden mee gedeeeld kunnen worden. Ook zijn we er achter gekomen dat remote testen wat meer tijd in beslag neemt (de test zelf) dan wanneer je samen in een ruimte zit. 
+
 van https://www.globaljobbing.nl/werken-buitenland-interviews-op-afstand/
 van https://medium.com/@sjoerdwalinga/zo-doe-je-telefonische-interviews-als-een-pro-d4d2813c2cf4
