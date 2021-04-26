@@ -5,6 +5,25 @@ Voor de tweede test heb ik een nieuw prototype gemaakt, dat al iets meer gerecht
 
 ![Schermopname (155)](https://user-images.githubusercontent.com/60625329/114717419-4fa56900-9d35-11eb-9f37-399c4de3f888.png)
 
+omdat er niet zomaar geluid afgespeeld mag worden, moet er eerst op het scherm geklikt worden, daarna pas kan ik geluid afspelen.
+
+```js 
+window.onclick = function () {
+    dryAudio.play()
+}
+```
+
+Om de grotere cursus toe te voegen, maak ik simpelweg een html element dat constant de muis zal volgen.
+```js
+window.addEventListener('mousemove', (e) => {
+    let y = e.pageY - (cursor.offsetHeight / 2)
+    let x = e.pageX - (cursor.offsetWidth / 2)
+    cursor.style.top = y + 'px'
+    cursor.style.left = x + 'px'
+})
+```
+
+
 De belangrijkste vragen die ik heb zijn:
 * Wat wordt de eerste reactie van Roger wanneer hij de pagina bekijkt (screenreader of restvisus)
 * Hoe navigeert Roger door de pagina? (toetsenbord of muis)
