@@ -15,3 +15,4 @@ Bij digitale interviews kan het gesprek opgenomen worden (check of alle partijen
 
 
 van https://www.globaljobbing.nl/werken-buitenland-interviews-op-afstand/
+van https://medium.com/@sjoerdwalinga/zo-doe-je-telefonische-interviews-als-een-pro-d4d2813c2cf4
