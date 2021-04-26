@@ -12,6 +12,63 @@ De belangrijkste vragen samengevat zijn:
 
 De tabellen die ik Roger wil gaan laten testen zijn beide net iets anders opgebouwd, de eerste tabel is een voorbeeld van W3Schools, niet specifiek gericht op semantiek. Het tweede voorbeeld is van A11y-101, een platform strict gericht op toeganklijkheid. 
 
+#### Tabel 1 
+```html
+ <table>
+            <caption>Etenswaren</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Product</th>
+                    <th scope="col">Prijs</th>
+                    <th scope="col">Vegan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Perzik</th>
+                    <td>1,99 €</td>
+                    <td>ja</td>
+                </tr>
+                <tr>
+                    <th scope="row">Komkommer</th>
+                    <td>0,99 €</td>
+                    <td>ja</td>
+                </tr>
+                <tr>
+                    <th scope="row">Cheeseburger</th>
+                    <td>7,99 €</td>
+                    <td>nee</td>
+                </tr>
+                <tr>
+                    <th scope="row">Aubergine</th>
+                    <td>1,35 €</td>
+                    <td>ja</td>
+                </tr>
+            </tbody>
+        </table>
+```
+
+#### Tabel 2 
+```html 
+ <table>
+            <tr>
+                <th>Voornaam</th>
+                <th>Achternaam</th>
+                <th>Leeftijd</th>
+            </tr>
+            <tr>
+                <td>Jill</td>
+                <td>Smith</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>Eve</td>
+                <td>Jackson</td>
+                <td>94</td>
+            </tr>
+        </table>
+```
+
 ### Exclusive design
 Het is hier belangrijk om te zien dat de vragen zeer specifiek naar Roger gericht zijn, ik ga mij namelijk richten op een _exclusive design_, een design dat gericht is op een zeer specifieke doelgroep, Roger in mijn geval.
 
